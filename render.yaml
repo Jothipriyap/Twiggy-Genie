@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: twiggy-genie
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ORDER_STAGE_SECONDS
+        value: "12"
+      - key: HIGH_VALUE_THRESHOLD_INR
+        value: "2000"
+      - key: AGENT_MODE
+        value: auto
